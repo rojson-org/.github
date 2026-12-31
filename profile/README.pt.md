@@ -70,12 +70,12 @@ ids = rojson.loads(response.content, fields=["id"])
 <a href="https://rojson.org/pt/javascript"><img src="https://raw.githubusercontent.com/rojson-org/.github/main/profile/images/install/nodejs.pt.svg" alt="Node.js e JavaScript" height="30"></a>
 
 ```sh
-npm install rojson
+npm install @rojson-org/rojson
 ```
 
 ```js
 import express from "express";
-import ROJSON from "rojson";
+import ROJSON from "@rojson-org/rojson";
 
 const app = express();
 
