@@ -1,0 +1,47 @@
+name: Problem
+description: Something does not work as documented
+body:
+  - type: markdown
+    attributes:
+      value: For a vulnerability, use the private form linked in SECURITY.md instead of this one.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where is the problem?
+      options:
+        - PHP
+        - PHP, native extension
+        - Python
+        - JavaScript and Node.js
+        - Java and Kotlin
+        - .NET
+        - Go
+        - Ruby
+        - Dart and Flutter
+        - Swift
+        - C and C++
+        - Rust
+        - Specification
+        - Website
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Version of the library, of the language and of the operating system
+      placeholder: rojson 0.5.0, Python 3.14, Ubuntu 26.04
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      description: The shortest code or file that shows the problem. Remove private data first.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true

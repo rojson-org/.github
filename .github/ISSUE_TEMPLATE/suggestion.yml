@@ -1,0 +1,14 @@
+name: Suggestion
+description: A new function, a new language or a change in the format
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do?
+      description: Describe the case. Example data helps.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you solve it?
