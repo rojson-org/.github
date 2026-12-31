@@ -49,7 +49,7 @@ $orders = rojson_decode(Http::get($url)->body());
 <a href="https://rojson.org/python"><img src="https://raw.githubusercontent.com/rojson-org/.github/main/profile/images/install/python.svg" alt="Python" height="30"></a>
 
 ```sh
-pip install rojson
+pip install pyrojson
 ```
 
 ```python
